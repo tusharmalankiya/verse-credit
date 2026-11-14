@@ -1,0 +1,33 @@
+.sub-title-wrapper {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
+
+.sub-title-line {
+  height: 1px;
+  max-width: 4.6875rem;
+  width: 100%;
+  min-width: 0;
+  background: var(--color-primary-blue);
+}
+
+.sub-title-txt {
+  font-family: var(--font-inter);
+  font-weight: 600;
+  font-size: 1rem;
+  line-height: 120%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  color: var(--color-primary-blue);
+  text-wrap: nowrap;
+}
+
+@media (max-width: 549.98px){
+  .sub-title-txt{
+    font-size: .875rem;
+  }
+
+}

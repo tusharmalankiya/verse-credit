@@ -1,0 +1,70 @@
+.hero-marquee {
+  background: var(--color-blue);
+  padding: 2rem 0;
+  overflow: hidden;
+  white-space: nowrap;
+  width: 100%;
+}
+
+.hero-marquee-track {
+  width: max-content;
+  animation: marquee 25s linear infinite;
+  display: flex;
+}
+
+.hero-marquee-content {
+  display: flex;
+  align-items: center;
+  font-family: var(--font-manrope);
+  font-weight: 500;
+  font-size: 1.25rem;
+  line-height: 140%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  text-transform: uppercase;
+  color: white;
+  letter-spacing: 0.05em;
+  word-spacing: 0.1em;
+}
+
+.hero-marquee-content span {
+  margin-right: 4rem;
+}
+
+.hero-marquee-dot{
+    aspect-ratio: 1/1;
+    width: .625rem;
+    background: white;
+    border-radius: 50%;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+
+
+@media (max-width: 991px){
+  .hero-marquee{
+    padding: 1.25rem 0;
+  }
+}
+
+@media (max-width: 549.98px){
+
+  .hero-marquee-content span{
+    margin-right: 2rem;
+  }
+  .hero-marquee-txt{
+    font-size: 1rem;
+  }
+  
+  .hero-marquee-dot{
+    width: 0.5rem;
+  }
+}
