@@ -27,6 +27,8 @@
 
 .benefits-block-inner {
   background: var(--background);
+  height: 100%;
+  width: 100%;
   padding: 1.5rem;
   /* border: 1px solid #0b1f46cc; */
   display: grid;
