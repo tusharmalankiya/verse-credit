@@ -93,110 +93,129 @@ export default function Benefits() {
               More privileges. Better experiences.
             </h2>
           </div>
-          <div ref={swiperRef} className="benefits-content" data-text-animation="fade">
+          <div
+            ref={swiperRef}
+            className="benefits-content"
+            data-text-animation="fade"
+          >
             <div className="benefits-content-wrap">
               <div className="benefits-block">
-                <ShoppingBag />
-                <div className="benefits-block-right">
-                  <div className="ben-r-top">
-                    <h6 className="benefits-title">Exclusive Discounts</h6>
-                    <p className="benefits-txt">
-                      Enjoy special prices and exclusive offers at selected
-                      stories
-                    </p>
+                <div className="benefits-block-inner">
+                  <ShoppingBag />
+                  <div className="benefits-block-right">
+                    <div className="ben-r-top">
+                      <h6 className="benefits-title">Exclusive Discounts</h6>
+                      <p className="benefits-txt">
+                        Enjoy special prices and exclusive offers at selected
+                        stories
+                      </p>
+                    </div>
+                    <a href="mailto:hello@verse.com">
+                      <button className="learn-more-btn">
+                        Learn more
+                        <Arrow />
+                      </button>
+                    </a>
                   </div>
-                  <a href="mailto:hello@verse.com">
-                    <button className="learn-more-btn">
-                      Learn more
-                      <Arrow />
-                    </button>
-                  </a>
                 </div>
               </div>
               <div className="benefits-block">
-                <Lightning />
-                <div className="benefits-block-right">
-                  <div className="ben-r-top">
-                    <h6 className="benefits-title">Priority Checkout</h6>
-                    <p className="benefits-txt">
-                      Skip the regular queue with dedicated checkout privileges.
-                    </p>
+                <div className="benefits-block-inner">
+                  <Lightning />
+                  <div className="benefits-block-right">
+                    <div className="ben-r-top">
+                      <h6 className="benefits-title">Priority Checkout</h6>
+                      <p className="benefits-txt">
+                        Skip the regular queue with dedicated checkout
+                        privileges.
+                      </p>
+                    </div>
+                    <a href="mailto:hello@verse.com">
+                      <button className="learn-more-btn">
+                        Learn more
+                        <Arrow />
+                      </button>
+                    </a>
                   </div>
-                  <a href="mailto:hello@verse.com">
-                    <button className="learn-more-btn">
-                      Learn more
-                      <Arrow />
-                    </button>
-                  </a>
                 </div>
               </div>
               <div className="benefits-block">
-                <Shop />
-                <div className="benefits-block-right">
-                  <div className="ben-r-top">
-                    <h6 className="benefits-title">Premium Partners</h6>
-                    <p className="benefits-txt">
-                      Access exclusive benefits across our curated merchant
-                      network.
-                    </p>
+                <div className="benefits-block-inner">
+                  <Shop />
+                  <div className="benefits-block-right">
+                    <div className="ben-r-top">
+                      <h6 className="benefits-title">Premium Partners</h6>
+                      <p className="benefits-txt">
+                        Access exclusive benefits across our curated merchant
+                        network.
+                      </p>
+                    </div>
+                    <a href="mailto:hello@verse.com">
+                      <button className="learn-more-btn">
+                        Learn more
+                        <Arrow />
+                      </button>
+                    </a>
                   </div>
-                  <a href="mailto:hello@verse.com">
-                    <button className="learn-more-btn">
-                      Learn more
-                      <Arrow />
-                    </button>
-                  </a>
                 </div>
               </div>
               <div className="benefits-block">
-                <Gift />
-                <div className="benefits-block-right">
-                  <div className="ben-r-top">
-                    <h6 className="benefits-title">Member Rewards</h6>
-                    <p className="benefits-txt">
-                      Discover special promotions and shopping privileges.
-                    </p>
+                <div className="benefits-block-inner">
+                  <Gift />
+                  <div className="benefits-block-right">
+                    <div className="ben-r-top">
+                      <h6 className="benefits-title">Member Rewards</h6>
+                      <p className="benefits-txt">
+                        Discover special promotions and shopping privileges.
+                      </p>
+                    </div>
+                    <a href="mailto:hello@verse.com">
+                      <button className="learn-more-btn">
+                        Learn more
+                        <Arrow />
+                      </button>
+                    </a>
                   </div>
-                  <a href="mailto:hello@verse.com">
-                    <button className="learn-more-btn">
-                      Learn more
-                      <Arrow />
-                    </button>
-                  </a>
                 </div>
               </div>
               <div className="benefits-block">
-                <Card />
-                <div className="benefits-block-right">
-                  <div className="ben-r-top">
-                    <h6 className="benefits-title">Seamless Payments</h6>
-                    <p className="benefits-txt">
-                      Enjoy convenient payments wherever your card is accepted.
-                    </p>
+                <div className="benefits-block-inner">
+                  <Card />
+                  <div className="benefits-block-right">
+                    <div className="ben-r-top">
+                      <h6 className="benefits-title">Seamless Payments</h6>
+                      <p className="benefits-txt">
+                        Enjoy convenient payments wherever your card is
+                        accepted.
+                      </p>
+                    </div>
+                    <a href="mailto:hello@verse.com">
+                      <button className="learn-more-btn">
+                        Learn more
+                        <Arrow />
+                      </button>
+                    </a>
                   </div>
-                  <a href="mailto:hello@verse.com">
-                    <button className="learn-more-btn">
-                      Learn more
-                      <Arrow />
-                    </button>
-                  </a>
                 </div>
               </div>
               <div className="benefits-block">
-                <Star />
-                <div className="benefits-block-right">
-                  <div className="ben-r-top">
-                    <h6 className="benefits-title">Everyday Exclusives</h6>
-                    <p className="benefits-txt">
-                      Experience more value with privileges designed around you.
-                    </p>
+                <div className="benefits-block-inner">
+                  <Star />
+                  <div className="benefits-block-right">
+                    <div className="ben-r-top">
+                      <h6 className="benefits-title">Everyday Exclusives</h6>
+                      <p className="benefits-txt">
+                        Experience more value with privileges designed around
+                        you.
+                      </p>
+                    </div>
+                    <a href="mailto:hello@verse.com">
+                      <button className="learn-more-btn">
+                        Learn more
+                        <Arrow />
+                      </button>
+                    </a>
                   </div>
-                  <a href="mailto:hello@verse.com">
-                    <button className="learn-more-btn">
-                      Learn more
-                      <Arrow />
-                    </button>
-                  </a>
                 </div>
               </div>
             </div>
