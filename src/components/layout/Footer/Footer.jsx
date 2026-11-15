@@ -13,16 +13,16 @@ import { scrollToId } from "@/utils/smoothScroll";
 import { useState } from "react";
 
 export default function Footer() {
-const [activeAccordion, setActiveAccordion] = useState(0);
+  const [activeAccordion, setActiveAccordion] = useState(0);
 
-const isMobile = () =>
-  typeof window !== "undefined" && window.innerWidth < 991;
+  const isMobile = () =>
+    typeof window !== "undefined" && window.innerWidth < 991;
 
-const toggleAccordion = (index) => {
-  if (!isMobile()) return;
+  const toggleAccordion = (index) => {
+    if (!isMobile()) return;
 
-  setActiveAccordion((prev) => (prev === index ? null : index));
-};  
+    setActiveAccordion((prev) => (prev === index ? null : index));
+  };
 
   function handleScroll(e, id, offset = 0) {
     e.preventDefault();
@@ -45,10 +45,17 @@ const toggleAccordion = (index) => {
                 Premium shopping privileges. More value in every experience.
               </p>
             </div>
-            <div className={`footer-content-block ${activeAccordion === 0 ? "active" : ""}`}>
-              <div className="footer-cat-block" onClick={() => toggleAccordion(0)}>
+            <div
+              className={`footer-content-block ${activeAccordion === 0 ? "active" : ""}`}
+            >
+              <div
+                className="footer-cat-block"
+                onClick={() => toggleAccordion(0)}
+              >
                 <span className="footer-cat-title">BENEFITS</span>
-                <DropDown className={`dropdown-icon ${activeAccordion === 0 ? "active" : ""}`} />
+                <DropDown
+                  className={`dropdown-icon ${activeAccordion === 0 ? "active" : ""}`}
+                />
               </div>
 
               <div className="footer-links-wrapper">
@@ -90,10 +97,17 @@ const toggleAccordion = (index) => {
                 </div>
               </div>
             </div>
-            <div className={`footer-content-block ${activeAccordion === 1 ? "active" : ""}`}>
-              <div onClick={() => toggleAccordion(1)} className="footer-cat-block">
+            <div
+              className={`footer-content-block ${activeAccordion === 1 ? "active" : ""}`}
+            >
+              <div
+                onClick={() => toggleAccordion(1)}
+                className="footer-cat-block"
+              >
                 <span className="footer-cat-title">COMPANY</span>
-                <DropDown  className={`dropdown-icon ${activeAccordion === 1 ? "active" : ""}`} />
+                <DropDown
+                  className={`dropdown-icon ${activeAccordion === 1 ? "active" : ""}`}
+                />
               </div>
 
               <div className="footer-links-wrapper">
@@ -129,10 +143,17 @@ const toggleAccordion = (index) => {
                 </div>
               </div>
             </div>
-            <div className={`footer-content-block connect ${activeAccordion === 2 ? "active" : ""}`}>
-              <div onClick={() => toggleAccordion(2)} className="footer-cat-block">
+            <div
+              className={`footer-content-block connect ${activeAccordion === 2 ? "active" : ""}`}
+            >
+              <div
+                onClick={() => toggleAccordion(2)}
+                className="footer-cat-block"
+              >
                 <span className="footer-cat-title">CONNECT</span>
-                <DropDown className={`dropdown-icon ${activeAccordion === 2 ? "active" : ""}`} />
+                <DropDown
+                  className={`dropdown-icon ${activeAccordion === 2 ? "active" : ""}`}
+                />
               </div>
 
               <div className="footer-links-wrapper">
@@ -190,7 +211,24 @@ const toggleAccordion = (index) => {
                 <p>Privacy Policy</p>
               </a>
             </div>
+            <p className="f-bottom-credit">
+              Designed & Developed By{" "}
+              <a href="" target="_blank" rel="noopener noreferrer">
+                Tushar Malankiya
+              </a>
+            </p>
           </div>
+        </div>
+      </div>
+      <div className="fb-credit-block">
+        <div className="container">
+
+      <p className="f-bottom-credit m">
+        Designed & Developed By{" "}
+        <a href="" target="_blank" rel="noopener noreferrer">
+          Tushar Malankiya
+        </a>
+      </p>
         </div>
       </div>
     </section>
