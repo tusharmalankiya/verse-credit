@@ -146,6 +146,10 @@
   padding-top: 6.25rem;
 }
 
+.hero-shape {
+       width: 21.6875rem;
+  }
+
     .hero-wrapper {
       gap: 3rem;
     }
