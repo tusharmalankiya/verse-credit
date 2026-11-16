@@ -99,7 +99,7 @@
 
 @media (max-width: 991px) {
   .section-hero {
-  padding-top: 11.25rem;
+    padding-top: 11.25rem;
   }
   .hero-shape {
     right: unset;
@@ -116,13 +116,13 @@
     text-align: center;
   }
 
-  .hero-heading{
+  .hero-heading {
     /* font-size: clamp(
     4rem,
     -12.375rem + 25.7623vw,
     5.5rem
   ); */
-  font-size: 4.25rem;
+    font-size: 4.25rem;
   }
 
   .hero-right {
@@ -142,33 +142,33 @@
 }
 
 @media (max-width: 549.98px) {
-.section-hero{
-  padding-top: 6.25rem;
-}
-
-.hero-shape {
-       width: 21.6875rem;
+  .section-hero {
+    padding-top: 6.25rem;
   }
 
-    .hero-wrapper {
-      gap: 3rem;
-    }
+  .hero-shape {
+    width: 100%;
+  }
 
-.hero-heading{
-  font-size: 3rem;
-}
+  .hero-wrapper {
+    gap: 3rem;
+  }
 
-.hero-para{
-  font-size: 1.25rem;
-}
+  .hero-heading {
+    font-size: 3rem;
+  }
 
-.hero-cta-wrapper{
-  flex-wrap: wrap;
-  gap: 1rem;
-  margin-top: 2rem;
-}
+  .hero-para {
+    font-size: 1.25rem;
+  }
 
-.hero-right{
-  width: 100%;
-}
+  .hero-cta-wrapper {
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+
+  .hero-right {
+    width: 100%;
+  }
 }
